@@ -1,12 +1,12 @@
 # Haris Shakeel
 
-I’m a software engineer in Lahore, Pakistan. At NaxTech, I build AI agents with human approval workflows and computer vision systems for virtual try-on. I also build multi-tenant SaaS products, mainly with Python, TypeScript, FastAPI, Next.js and PostgreSQL.
+I’m a software engineer in Lahore, Pakistan. I build AI agent systems, multi-tenant SaaS platforms and computer vision pipelines, mainly with Python, TypeScript, FastAPI, Next.js and PostgreSQL.
 
 [harisshakeel.site](https://www.harisshakeel.site/) · [linkedin.com/in/haris-shakeel-5559852b9](https://www.linkedin.com/in/haris-shakeel-5559852b9/) · [github.com/harisshakeel](https://github.com/harisshakeel)
 
 ## AI agents and evaluation
 
-**[MAVIS](https://www.harisshakeel.site/projects/mavis)** — Virtual assistants review work that Claude Code agents prepare for clients. I built the agents’ memory and workflow engine, including steps that pause for human approval. I connected agents to each user’s tools through MCP and OAuth and built an evaluation to check whether completed runs actually fulfilled the user’s request.
+**[MAVIS](https://www.harisshakeel.site/projects/mavis)**: a multi-tenant platform that runs Claude Code agents on client work. I built the workflow automation and the first version of the MCP layer, which gives agents 10,000+ tools across 3,000+ apps through each user’s own OAuth. I also measured 9,451 agent runs, found 86% of tokens went to rereading transcripts and added context compaction.
 
 **[AFK.ai](https://github.com/harisshakeel/AFK-ai)** — I built a meeting assistant that links each summary point to the moment it was said. Ask for a follow-up during a call and the assistant drafts it for you to review before sending.
 
